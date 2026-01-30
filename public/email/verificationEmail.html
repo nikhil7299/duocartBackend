@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* General styles */
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: left;
+            border-top: 4px solid red;
+            padding-bottom: 10px;
+        }
+
+        .header h1 {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .message {
+            font-size: 16px;
+            color: #555;
+            margin: 10px 0;
+        }
+
+        .logo-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .logo-container img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .verification-code {
+            text-align: center;
+            font-size: 18px;
+            margin: 20px 0;
+        }
+
+        .verification-code strong {
+            font-size: 20px;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 14px;
+            margin-top: 20px;
+            color: #777;
+        }
+
+        .footer a {
+            color: #777;
+            text-decoration: none;
+        }
+
+        /* Media Queries for responsiveness */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100%;
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .message {
+                font-size: 14px;
+            }
+
+            .verification-code {
+                font-size: 16px;
+            }
+
+            .verification-code strong {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="email-container">
+        <div class="header">
+            <h1>Hello {{email}},</h1>
+            <p class="message">
+                This mail is regarding verification of your email used for login on DuoCart.
+            </p>
+        </div>
+
+        <div class="logo-container">
+            <img src="{{imageUrl}}" alt="DuoCart Logo">
+        </div>
+
+        <div class="verification-code">
+            Your Verification code for DuoCart is: <strong>{{code}}</strong><br>
+            This code will expire in <strong>10 minutes</strong>.
+        </div>
+
+        <div class="footer">
+            <a href="[unsubscribe_url]">Unsubscribe</a> from our emails
+        </div>
+    </div>
+
+</body>
+
+</html>
